@@ -1,0 +1,94 @@
+/*
+ * Кастомные стили для сайта Ксении Нятиной на Tilda
+ * Вставить в: Настройки сайта → Дополнительно → CSS
+ *
+ * Палитра:
+ *   Фон:       #F5F0E8  (кремовый)
+ *   Акцент:    #C9A96E  (тёплое золото)
+ *   Текст:     #2C2C2C  (тёмно-серый)
+ *   Подтекст:  #7A6E62  (тёплый серо-коричневый)
+ *   Белый:     #FFFFFF
+ */
+
+/* ── Глобальные переменные ───────────────────────── */
+:root {
+  --color-bg:      #F5F0E8;
+  --color-accent:  #C9A96E;
+  --color-text:    #2C2C2C;
+  --color-subtle:  #7A6E62;
+  --color-white:   #FFFFFF;
+  --font-heading:  'Playfair Display', 'Georgia', serif;
+  --font-body:     'Inter', 'Arial', sans-serif;
+}
+
+/* ── Фон страницы ────────────────────────────────── */
+body,
+.t-body {
+  background-color: var(--color-bg) !important;
+  color: var(--color-text) !important;
+}
+
+/* ── Заголовки ───────────────────────────────────── */
+h1, h2, h3,
+.t-heading,
+.t-title,
+[class*="t-title"],
+[class*="t-name"] {
+  font-family: var(--font-heading) !important;
+  color: var(--color-text) !important;
+}
+
+/* ── Кнопки ──────────────────────────────────────── */
+.t-btn,
+.t-submit {
+  background-color: var(--color-accent) !important;
+  border-color: var(--color-accent) !important;
+  color: var(--color-white) !important;
+  border-radius: 2px !important;
+  letter-spacing: 0.05em;
+  transition: opacity 0.2s ease;
+}
+
+.t-btn:hover,
+.t-submit:hover {
+  opacity: 0.85;
+}
+
+/* ── Карточки (блоки фич, отзывов) ──────────────── */
+.t-card,
+.t-col,
+[class*="t-card"] {
+  background-color: var(--color-white) !important;
+  border-radius: 4px;
+}
+
+/* ── Разделители и акцентные линии ───────────────── */
+.t-line,
+hr {
+  border-color: var(--color-accent) !important;
+}
+
+/* ── Нумерованные шаги (Steps) ───────────────────── */
+[class*="t-step-number"],
+[class*="t-num"] {
+  color: var(--color-accent) !important;
+  font-family: var(--font-heading) !important;
+}
+
+/* ── Форма ───────────────────────────────────────── */
+.t-input,
+.t-textarea {
+  border-color: #D9D0C3 !important;
+  background-color: var(--color-white) !important;
+}
+
+.t-input:focus,
+.t-textarea:focus {
+  border-color: var(--color-accent) !important;
+  outline: none;
+}
+
+/* ── Footer ──────────────────────────────────────── */
+.t-footer {
+  background-color: #EDE7DB !important;
+}
